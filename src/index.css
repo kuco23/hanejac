@@ -42,10 +42,11 @@ body {
 a {
   color: var(--color-text-primary);
   text-decoration: none;
+  transition: opacity 0.15s;
 }
 
 a:hover {
-  text-decoration: underline;
+  opacity: 0.6;
 }
 
 /* Markdown prose styling */

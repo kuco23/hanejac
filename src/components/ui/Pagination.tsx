@@ -12,7 +12,7 @@ export default function Pagination({ page, totalPages, onPageChange }: Paginatio
       <button
         onClick={() => onPageChange(page - 1)}
         disabled={page === 0}
-        className="text-text-primary font-bold disabled:text-text-secondary disabled:font-normal disabled:cursor-not-allowed hover:underline"
+        className="text-text-primary font-bold disabled:text-text-secondary disabled:font-normal disabled:cursor-not-allowed hover:opacity-60"
       >
         &larr; PREV
       </button>
@@ -22,7 +22,7 @@ export default function Pagination({ page, totalPages, onPageChange }: Paginatio
       <button
         onClick={() => onPageChange(page + 1)}
         disabled={page >= totalPages - 1}
-        className="text-text-primary font-bold disabled:text-text-secondary disabled:font-normal disabled:cursor-not-allowed hover:underline"
+        className="text-text-primary font-bold disabled:text-text-secondary disabled:font-normal disabled:cursor-not-allowed hover:opacity-60"
       >
         NEXT &rarr;
       </button>

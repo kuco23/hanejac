@@ -22,7 +22,7 @@ export default function ReviewCard({ review }: { review: ReviewMeta }) {
       </div>
       <Link
         to={`/reviews/${review.slug}`}
-        className="text-text-primary hover:underline"
+        className="text-text-primary hover:opacity-60"
       >
         <h2 className="text-xl font-bold mb-2">{review.title}</h2>
       </Link>
@@ -36,7 +36,7 @@ export default function ReviewCard({ review }: { review: ReviewMeta }) {
       </div>
       <Link
         to={`/reviews/${review.slug}`}
-        className="text-xs font-bold text-text-primary uppercase tracking-wider hover:underline"
+        className="text-xs font-bold text-text-primary uppercase tracking-wider hover:opacity-60"
       >
         Read More &rarr;
       </Link>

@@ -8,7 +8,7 @@ export default function ReviewTagPill({ tag }: { tag: string }) {
   return (
     <Link
       to={isActive ? '/' : `/?tag=${encodeURIComponent(tag)}`}
-      className={`inline-block px-2 py-0.5 text-xs border hover:no-underline transition-colors ${
+      className={`inline-block px-2 py-0.5 text-xs border hover:opacity-100 transition-colors ${
         isActive
           ? 'border-text-primary text-text-primary bg-text-primary/5'
           : 'border-border-subtle text-text-secondary hover:text-text-primary hover:border-text-primary'

@@ -30,7 +30,7 @@ function RelatedReviews({ currentSlug, tags }: { currentSlug: string; tags: stri
           <Link
             key={r.slug}
             to={`/reviews/${r.slug}`}
-            className="block p-4 border border-border-subtle hover:border-text-primary hover:no-underline transition-colors"
+            className="block p-4 border border-border-subtle hover:border-text-primary hover:opacity-100 transition-colors"
           >
             <h4 className="text-sm font-bold text-text-primary mb-1">{r.title}</h4>
             <p className="text-xs text-text-secondary">{r.director} &middot; {r.year}</p>
@@ -52,7 +52,7 @@ export default function ReviewPage() {
       <div className="max-w-4xl mx-auto px-4 py-12 text-center">
         <h2 className="text-2xl font-bold mb-4">Review Not Found</h2>
         <p className="text-text-secondary mb-6">The review you're looking for doesn't exist.</p>
-        <Link to="/" className="text-text-primary underline">
+        <Link to="/" className="text-text-primary">
           &larr; Back to all reviews
         </Link>
       </div>
@@ -119,7 +119,7 @@ export default function ReviewPage() {
       <RelatedReviews currentSlug={meta.slug} tags={meta.tags} />
 
       <div className="mt-12 pb-8">
-        <Link to="/" className="text-text-primary text-sm underline">
+        <Link to="/" className="text-text-primary text-sm">
           &larr; Back to all reviews
         </Link>
       </div>
