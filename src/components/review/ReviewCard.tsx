@@ -18,11 +18,11 @@ export default function ReviewCard({ review }: { review: ReviewMeta }) {
         <span>&middot;</span>
         <span>{review.year}</span>
         <span>&middot;</span>
-        <span className="text-text-accent font-bold">{review.rating}/10</span>
+        <span className="text-text-primary font-bold">{review.rating}/10</span>
       </div>
       <Link
         to={`/reviews/${review.slug}`}
-        className="text-text-primary hover:text-text-accent hover:no-underline transition-colors"
+        className="text-text-primary hover:underline"
       >
         <h2 className="text-xl font-bold mb-2">{review.title}</h2>
       </Link>
@@ -36,7 +36,7 @@ export default function ReviewCard({ review }: { review: ReviewMeta }) {
       </div>
       <Link
         to={`/reviews/${review.slug}`}
-        className="text-xs font-bold text-text-accent uppercase tracking-wider"
+        className="text-xs font-bold text-text-primary uppercase tracking-wider hover:underline"
       >
         Read More &rarr;
       </Link>

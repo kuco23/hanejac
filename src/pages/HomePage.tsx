@@ -69,7 +69,7 @@ export default function HomePage() {
       {tag && (
         <div className="mt-4 text-sm text-text-secondary">
           Filtering by tag:{' '}
-          <span className="text-text-accent font-bold">{tag}</span>
+          <span className="text-text-primary font-bold">{tag}</span>
           <button
             onClick={() => updateParams({ tag: null, page: null })}
             className="ml-2 text-text-secondary hover:text-text-primary"

@@ -26,7 +26,7 @@ export default function SearchBar({ value, onChange }: SearchBarProps) {
         value={input}
         onChange={(e) => setInput(e.target.value)}
         placeholder="Search reviews..."
-        className="w-full bg-bg-secondary border border-border-subtle rounded px-4 py-2 text-sm text-text-primary placeholder-text-secondary focus:outline-none focus:border-text-accent transition-colors font-mono"
+        className="w-full bg-bg-secondary border border-border-subtle px-4 py-2 text-sm text-text-primary placeholder-text-secondary focus:outline-none focus:border-text-primary transition-colors font-mono"
       />
       {input && (
         <button
