@@ -5,7 +5,7 @@ import autoprefixer from 'autoprefixer'
 
 export default defineConfig(({ command }) => ({
   plugins: [react()],
-  base: command === 'build' ? '/movie-review/' : '/',
+  base: command === 'build' ? '/hanejac/' : '/',
   css: {
     postcss: {
       plugins: [tailwindcss, autoprefixer],
