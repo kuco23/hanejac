@@ -22,6 +22,13 @@
     </script>
   </head>
   <body>
+    <script>
+      // Apply saved theme before render to prevent flash
+      (function() {
+        var t = localStorage.getItem('HANEJAC_THEME');
+        if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+      })();
+    </script>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
